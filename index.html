@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PriceBack support: common questions about receipt scanning, price adjustments, privacy, and Black Friday shopping.">
+<title>PriceBack Support</title>
+<style>
+  :root {
+    color-scheme: light;
+    --accent: #0B8457;
+    --accent-soft: #e8f5ef;
+    --bg: #f5f7f6;
+    --surface: #ffffff;
+    --text: #18312a;
+    --muted: #5b6b65;
+    --border: #dbe6e1;
+    --shadow: 0 10px 30px rgba(24, 49, 42, 0.08);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --accent: #3ddc9a;
+      --accent-soft: #12362b;
+      --bg: #0d1512;
+      --surface: #16221e;
+      --text: #eef7f2;
+      --muted: #a8bdb4;
+      --border: #2b4038;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { width: min(100% - 32px, 760px); margin: 0 auto; padding: 40px 0 56px; }
+  .eyebrow {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  h1 { font-size: clamp(32px, 8vw, 46px); line-height: 1.1; margin: 16px 0 12px; letter-spacing: -0.02em; }
+  h2 { font-size: 22px; line-height: 1.3; margin: 0 0 12px; }
+  p { margin: 0 0 16px; }
+  .lede { font-size: 18px; color: var(--muted); max-width: 60ch; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    padding: clamp(20px, 5vw, 32px);
+    margin-top: 28px;
+  }
+  .nav { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 24px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+  details { border-top: 1px solid var(--border); }
+  details:first-of-type { border-top: 0; }
+  summary {
+    cursor: pointer;
+    list-style: none;
+    min-height: 44px;
+    padding: 16px 28px 16px 0;
+    position: relative;
+    font-weight: 700;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+";
+    color: var(--accent);
+    font-size: 22px;
+    font-weight: 700;
+    position: absolute;
+    right: 2px;
+    top: 12px;
+  }
+  details[open] summary::after { content: "−"; }
+  details p { color: var(--muted); padding-right: 8px; }
+  .contact { border-left: 4px solid var(--accent); }
+  .disclaimer { color: var(--muted); font-size: 14px; margin-top: 28px; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 28px; text-align: center; }
+  @media (max-width: 480px) {
+    .wrap { width: min(100% - 24px, 760px); padding-top: 28px; }
+    .card { border-radius: 14px; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <span class="eyebrow">PriceBack Support</span>
+  <h1>We are here to help.</h1>
+  <p class="lede">Short answers about price adjustments, receipt scanning, your privacy, and getting the most out of the app during the holidays.</p>
+
+  <nav class="nav" aria-label="Support navigation">
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </nav>
+
+  <section class="card" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Frequently asked questions</h2>
+
+    <details open>
+      <summary>How do price adjustments work?</summary>
+      <p>Costco generally allows price adjustments within 30 days of purchase. If an eligible item drops in price, bring your original receipt to Member Services and ask for the difference. Some categories, including electronics and seasonal items, may have different rules, so check with your warehouse. PriceBack tracks your 30-day window and reminds you before it closes.</p>
+    </details>
+
+    <details>
+      <summary>Why didn't my receipt scan?</summary>
+      <p>Receipts fade, wrinkle, and print differently in every warehouse. For best results, photograph the whole receipt in even light with the paper flat and the text in focus. For digital receipts, use a clear full-screen screenshot that includes item numbers and prices. If the scan misses something, review the result and add or edit items by hand before saving.</p>
+    </details>
+
+    <details>
+      <summary>Is my data shared?</summary>
+      <p>No. PriceBack has no account and keeps your receipts and photos on your iPhone (read with Apple Vision on the device). The only thing that leaves your iPhone is an item's product name when you open Nutrition, sent to the U.S. Department of Agriculture's FoodData Central to look up nutrition facts, never your receipt, location or identity. See the <a href="privacy.html">Privacy Policy</a>.</p>
+    </details>
+
+    <details>
+      <summary>What are your Black Friday tips?</summary>
+      <p>Save every receipt right away, including digital ones. Prices can change quickly during Black Friday week, so check your tracked items often and act before the 30-day window ends. Screenshot online prices and in-warehouse signs where allowed, keep item numbers visible in your photos, and compare the final price after instant savings.</p>
+    </details>
+
+    <details>
+      <summary>Does it work with digital receipts?</summary>
+      <p>Yes. You can use screenshots from the Costco app or a PDF from costco.com or email. For best results, make sure the full receipt is visible with item numbers and prices.</p>
+    </details>
+
+    <details>
+      <summary>Why didn&rsquo;t I get an alert?</summary>
+      <p>Alerts only appear when PriceBack detects a lower price for a tracked item within the 30-day window. Price sources include your own later receipts, the warehouse savings book, a shelf-tag scan, or a product page. If no lower price was found, no alert is sent.</p>
+    </details>
+
+    <details>
+      <summary>How do I claim?</summary>
+      <p>Go to the membership counter at your warehouse or start an online chat with Costco support. The app shows the item number, price paid, new price, and refund amount so you have the details ready.</p>
+    </details>
+  </section>
+
+  <section class="card contact" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Contact us</h2>
+    <p>Questions, bug reports, or scan problems? Email <a href="mailto:abhinav@abhinavmathur.net">abhinav@abhinavmathur.net</a>. Please include your iPhone model, iOS version, and a description of the issue. If you attach a receipt image, remove any personal information you do not want to share.</p>
+  </section>
+
+  <p class="disclaimer">PriceBack is not affiliated with, endorsed by, or sponsored by Costco Wholesale Corporation. Costco is a trademark of its respective owner.</p>
+  <footer>PriceBack Support &middot; <a href="privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
